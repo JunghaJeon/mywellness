@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - claude/session-011CUZgcWX7EWuj6Nc4RLHPA
+  workflow_dispatch:
 
 permissions:
   contents: read
